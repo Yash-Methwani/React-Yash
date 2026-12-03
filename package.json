@@ -1,0 +1,30 @@
+{
+  "name": "reactyash",
+  "version": "1.0.0",
+  "description": "learning advance react",
+  "homepage": "https://github.com/Yash-Methwani/React-Yash#readme",
+  "bugs": {
+    "url": "https://github.com/Yash-Methwani/React-Yash/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Yash-Methwani/React-Yash.git"
+  },
+  "license": "ISC",
+  "author": "Yash Methwani",
+  "type": "module",
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "browserslist": [
+    "last 2 versions"
+  ]
+  
+}

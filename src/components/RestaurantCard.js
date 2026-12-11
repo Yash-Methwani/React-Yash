@@ -2,7 +2,7 @@ import { CDN_URL } from "../utils/constants";
 
 const RestaurantCard = (props) => {
   const { resData } = props;
-  const {name , cuisines , avgRating , deliveryTime , costForTwo , cloudinaryImageId} = resData?.data;
+  const {name , cuisines , avgRating , sla , costForTwo , cloudinaryImageId} = resData?.info;
    
     return (
         <div className="res-card">
@@ -14,8 +14,8 @@ const RestaurantCard = (props) => {
             <h3>{name} </h3>
             <p>{cuisines.join(' , ')}</p>
             <h4>{avgRating} Star</h4>
-            <h4>₹{costForTwo / 100} FOR TWO</h4>
-            <h4>{deliveryTime} minutes</h4>
+            <h4>{costForTwo}</h4>
+            <h4>{sla.slaString}</h4>
         </div>
     )
 }
